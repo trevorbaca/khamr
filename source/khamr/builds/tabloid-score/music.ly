@@ -1,6 +1,6 @@
 % Al-kitab al-khamr (2015) for eleven players
 
-\version "2.25.26"
+\version "2.26.0"
 
 \include "stylesheet.ily"
 % \include "layout.ily"
